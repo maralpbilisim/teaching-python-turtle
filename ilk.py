@@ -13,4 +13,5 @@ t.sety(100)
 #t.reset() başlangıça gelir
 #t.home()
 shape("turtle")
+# şekil değiştirir
 screen.exitonclick()
